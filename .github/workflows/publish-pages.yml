@@ -34,7 +34,7 @@ jobs:
           rm -rf _content/.git* _templates/.git*
           mv -f _templates/* ./
           mv -f _content/* ./
-          rmdir _content _templates
+          rm -rf _content _templates
 
       - name: Download latest releases
         env:
