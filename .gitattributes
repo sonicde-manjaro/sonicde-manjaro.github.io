@@ -1,0 +1,3 @@
+/img/** merge=ours
+/README.md merge=ours
+/_config.yml merge=ours
